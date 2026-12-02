@@ -4,7 +4,7 @@
 
 - Họ và tên: Cao Trung Hiếu
 - MSSV: 2A202603993
-- Link repo: https://github.com/HieuCaoTlu/K5-L3B-Track3-Day18-CaoTrungHieu-2A202603993-MemorySystems4Agent — commit code đã chạy: `[điền hash sau khi commit]`
+- Link repo: https://github.com/HieuCaoTlu/K5-L3B-Track3-Day18-CaoTrungHieu-2A202603993-MemorySystems4Agent — commit code đã chạy: `fab9df1fdb1654067011e421e7fe56078792d5dc`
 - Môi trường: Windows 11, Python 3.12.13, venv chỉ cài `lab/config/requirements.txt` (pytest 8.4.2, python-dotenv, tabulate). Chạy offline, không API key.
 - Lệnh (từ root repo):
 
@@ -91,6 +91,6 @@ Không làm bonus (B1–B3), kể cả live mode. Core chạy offline hoàn toà
 Tự chấm phần bắt buộc: C1 5 · C2 10 · C3 15 · C4 10 · C5 15 · C6 10 · C7 10 · C8 10 · C9 5 · C10 10 = **100/100** (dự kiến). Bonus **0/10**. Hạn chế chính là extraction theo heuristic chưa bao phủ mọi cách diễn đạt.
 
 ## AI, tài liệu tham khảo và khó khăn
-
+- **AI**: hỗ trợ giải đáp thắc các checkpoint, hỗ trợ gợi ý sửa lại code khi đọc code gốc của mình
 - **Tài liệu**: tài liệu trong repo (`docs/contracts.md`, `docs/CHECKPOINTS.md`, `docs/student_guide.md`), helper `vi_text.py`.
 - **Khó khăn**: phân biệt nơi ở thật với địa danh trong câu đính chính, câu điều kiện và nhiễu ("đi họp", "câu đùa"); giữ summary đủ nhỏ để giảm prompt mà vẫn giữ fact sau nhiều lần nén.
